@@ -24,6 +24,6 @@ class MainActivity : AppCompatActivity() {
         }
         session.open(runtime!!)
         view.setSession(session)
-        session.loadUri("https://www.google.com")
+        session.loadUri("resource://android/assets/index.html")
     }
 }
