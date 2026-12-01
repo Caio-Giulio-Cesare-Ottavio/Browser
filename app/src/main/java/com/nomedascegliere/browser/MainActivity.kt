@@ -29,11 +29,6 @@ class MainActivity : AppCompatActivity() {
 val BtnBack = findViewById<Button>(R.id.btn_back)
 val BtnForward = findViewById<Button>(R.id.btn_forward)
 
-
-
-
-
-
- session.loadUri("resource://android/assets/index.html")
+session.loadUri("resource://android/assets/index.html")
     }
 }
